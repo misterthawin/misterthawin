@@ -2,61 +2,32 @@
 
 # Hi, I'm Thawin Yindee 👋
 
-### Computer Engineering & Cybersecurity Student · Developer · AI Automation Builder
+### Computer engineering student at KMITL · Developer · Curious builder
 
-<p>
-  <a href="https://github.com/misterthawin">GitHub</a> ·
-  <a href="https://misterthawin.me">Portfolio</a> ·
-  <a href="https://github.com/misterthawin?tab=repositories">Projects</a>
-</p>
+[Portfolio](https://misterthawin.me) · [GitHub repositories](https://github.com/misterthawin?tab=repositories)
 
 </div>
 
 ## About me
 
-I’m a Computer Engineering and Cybersecurity student at **King Mongkut’s Institute of Technology Ladkrabang (KMITL), Thailand**. I enjoy turning ideas into practical software, learning how systems work, and building tools that make repetitive work faster and more reliable.
+I'm studying computer engineering at **King Mongkut's Institute of Technology Ladkrabang (KMITL)** in Thailand. I like learning how software works, building practical projects, and making tools easier to use. I'm especially interested in web development, cybersecurity, and useful automation.
 
-My current interests combine **software development, cybersecurity, MCP, and AI agents**. I use automation and agent-based workflows to improve routine tasks, explore new technologies, and build useful developer experiences.
+## What I'm exploring
 
-## What I work with
+- **Web:** HTML, CSS, JavaScript
+- **Cloud-backed apps:** Firebase and Firestore
+- **Programming practice:** C and PowerShell
+- **Topics:** secure software, developer workflows, and automation
 
-| Area | Technologies |
-| --- | --- |
-| Programming | C · Python · JavaScript |
-| Web development | HTML · CSS · JavaScript |
-| Automation & AI | MCP · AI agents · Workflow automation |
-| Academic focus | Computer engineering · Cybersecurity |
+## Selected projects
 
-## Featured projects
+- **[Portfolio](https://misterthawin.me)** — A responsive home for my projects and learning.
+- **[NSC Bootcamp To-Do List](https://github.com/misterthawin/NSC-Bootcamp/tree/main/to-do-list-NSC-bootcamp-template-main/to-do-list-NSC-bootcamp-template-main)** — A browser task manager with Firestore, search, due-date sorting, and active/completed views.
+- **[C programming practice](https://github.com/misterthawin/C-Program)** — Commented examples and exercises as I learn C.
+- **[GitHub Skills practice](https://github.com/misterthawin/skills-copilot-codespaces-vscode)** — A workspace for experimenting with Copilot, Codespaces, and VS Code.
 
-- **[Portfolio website](https://misterthawin.me)** — My personal portfolio and professional home on the web.
-- **[ggezcode](https://github.com/misterthawin/ggezcode)** — A space for experiments, practice, and building in public.
-- **[ThawinX UI](https://github.com/misterthawin/ThawinX_UI)** — UI work and component experiments.
+## How I like to work
 
-## Currently learning
+> Stay curious, build thoughtfully, and make technology a little more useful.
 
-- Secure software and cybersecurity fundamentals
-- Better software architecture and maintainable code
-- MCP integrations and practical AI-agent workflows
-- Building polished, accessible web experiences
-
-## My approach
-
-> Learn continuously, build deliberately, and automate the work that should not slow people down.
-
-I care about writing understandable code, solving real problems, and improving through hands-on projects. I’m always open to collaboration, interesting technical challenges, and opportunities to build something useful.
-
-## GitHub activity
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=misterthawin&show_icons=true&hide_border=true&theme=transparent&rank_icon=github)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=misterthawin&layout=compact&hide_border=true&theme=transparent)
-
-</div>
-
-<div align="center">
-
-### Let’s build something meaningful.
-
-</div>
+I'm learning by doing and sharing projects as they grow. See you on [GitHub](https://github.com/misterthawin).
