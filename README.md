@@ -21,6 +21,7 @@ I'm studying computer engineering at **King Mongkut's Institute of Technology La
 
 ## Selected projects
 
+- **[StudySprint](https://github.com/misterthawin/studysprint)** — An offline-first study planner with focus sessions, weekly insights, and private local data.
 - **[Portfolio](https://misterthawin.me)** — A responsive home for my projects and learning.
 - **[NSC Bootcamp To-Do List](https://github.com/misterthawin/NSC-Bootcamp/tree/main/to-do-list-NSC-bootcamp-template-main/to-do-list-NSC-bootcamp-template-main)** — A browser task manager with Firestore, search, due-date sorting, and active/completed views.
 - **[C programming practice](https://github.com/misterthawin/C-Program)** — Commented examples and exercises as I learn C.
